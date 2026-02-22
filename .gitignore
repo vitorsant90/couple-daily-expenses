@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# GCP
+*.json
+!package.json
+!package-lock.json
+.gcloud/
+.config/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Credentials (NEVER COMMIT)
+docs/CREDENTIALS.md
+**/credentials.*
+**/*credentials*
+**/apikey*
+**/*secret*
+
+# Docker compose with real credentials
+evolution-vm/docker-compose.yml
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*.old
+
+# Local development
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Docker
+docker-compose.override.yml
+.dockerignore.local
